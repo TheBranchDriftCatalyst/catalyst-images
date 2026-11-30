@@ -85,7 +85,7 @@ requires-dist = [
     { name = "pydantic", specifier = ">=2.14.4" },
     { name = "pyyaml", specifier = ">=6.0.4" },
     { name = "uvicorn", extras = ["standard"], specifier = ">=0.54.0" },
-    { name = "websockets", specifier = ">=13" },
+    { name = "websockets", specifier = ">=13.1" },
 ]
 
 [package.metadata.requires-dev]
